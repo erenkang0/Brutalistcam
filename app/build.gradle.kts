@@ -27,6 +27,10 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
+            // Demo convenience: sign the release build with the auto-generated
+            // debug key so the published APK is directly installable without
+            // managing release-signing secrets in CI.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
