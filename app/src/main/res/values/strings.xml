@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">BrutalistCam</string>
+
+    <!-- Settings panel labels (verbatim from reference) -->
+    <string name="settings_copyright_label">COPYRIGHT</string>
+    <string name="settings_format_label">FORMAT</string>
+    <string name="settings_gallery_label">GALLERY</string>
+    <string name="settings_volume_up_label">VOLUME UP</string>
+    <string name="settings_ui_colour_label">UI COLOUR</string>
+
+    <!-- Settings panel values (verbatim from reference) -->
+    <string name="settings_format_value">VWFNDR™ JPG</string>
+    <string name="settings_gallery_value">DESTROY ALL PHOTOS</string>
+    <string name="settings_volume_up_value">MODE</string>
+
+    <!-- Owner / ownership stamp. %1$s = owner name, %2$s = device short model. -->
+    <string name="settings_ownership_format">%1$s ADLI KİŞİYE AİT %2$s</string>
+    <string name="default_owner_name">EREN DOĞU</string>
+
+    <!-- Control rail readouts -->
+    <string name="rail_preset_label">PRESET</string>
+    <string name="rail_preset_value">OFF</string>
+    <string name="rail_lens_label">LENS</string>
+    <string name="rail_mode_label">MODE</string>
+    <string name="rail_focus_label">FOCUS</string>
+    <string name="rail_iso_label">ISO</string>
+    <string name="rail_speed_label">SPEED</string>
+    <string name="rail_ev_label">EV</string>
+
+    <string name="mode_auto">AUTO</string>
+    <string name="mode_manual">MANUAL</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">DESTROY ALL PHOTOS</string>
+    <string name="gallery_empty">NO FRAMES YET</string>
+    <string name="gallery_today">TODAY</string>
+    <string name="gallery_default_location">ISTANBUL ↗</string>
+    <string name="gallery_destroy_confirm">DESTROY ALL PHOTOS?</string>
+    <string name="gallery_destroy_yes">DESTROY</string>
+    <string name="gallery_destroy_no">KEEP</string>
+
+    <string name="keep_shooting">KEEP SHOOTING →</string>
+    <string name="permission_rationale">CAMERA ACCESS REQUIRED</string>
+    <string name="permission_grant">GRANT</string>
+</resources>
