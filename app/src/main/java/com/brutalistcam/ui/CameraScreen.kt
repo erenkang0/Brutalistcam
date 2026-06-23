@@ -9,6 +9,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -276,7 +277,7 @@ private fun PreviewArea(
                 .size(width = boxW.dp, height = boxH.dp)
                 .background(Color(0xFF050505))
                 .pointerInput(Unit) {
-                    androidx.compose.foundation.gestures.detectTapGestures { offset ->
+                    detectTapGestures { offset ->
                         focusPoint = offset
                         viewModel.focusAt(offset.x / size.width, offset.y / size.height)
                     }

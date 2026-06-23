@@ -61,7 +61,7 @@ fun CameraPreview(
         modifier = modifier,
         factory = { ctx ->
             AutoFitTextureView(ctx).apply {
-                surfaceTextureListener = object : SurfaceTextureListener {
+                surfaceTextureListener = object : TextureView.SurfaceTextureListener {
                     override fun onSurfaceTextureAvailable(s: SurfaceTexture, w: Int, h: Int) {
                         val rotation = display?.rotation ?: Surface.ROTATION_0
                         configureTransform(this@apply, width, height, previewWidth, previewHeight, rotation)
